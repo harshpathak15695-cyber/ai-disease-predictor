@@ -1,0 +1,6 @@
+{
+  "name": "AI Disease Predictor",
+  "description": "AI-powered disease prediction platform with symptom analysis, medical report OCR, voice checker, and health assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
